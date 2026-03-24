@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:wght@300;400;500;600&family=Caveat:wght@400..700&family=Poppins:wght@300;400;500;600&display=swap');
+
+@theme {
+  --color-blush: #F8C8DC;
+  --color-beige: #F5E6DA;
+  --color-rose: #C75B7A;
+  --color-off-white: #FFF9F5;
+  --color-lavender: #D8C3F0;
+  
+  --font-script: "Dancing Script", cursive;
+  --font-handwritten: "Caveat", cursive;
+  --font-sans: "Poppins", "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-off-white);
+  color: #4A4A4A;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.polaroid {
+  background: white;
+  padding: 1rem;
+  padding-bottom: 3rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transform: rotate(-2deg);
+  transition: transform 0.3s ease;
+}
+
+.polaroid:hover {
+  transform: rotate(0deg) scale(1.02);
+}
+
+.letter-paper {
+  background-image: radial-gradient(#e5e5f7 0.5px, transparent 0.5px);
+  background-size: 10px 10px;
+  background-color: #ffffff;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-off-white);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-blush);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-rose);
+}

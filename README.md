@@ -1,11 +1,28 @@
-<div align="center">
+# Falling in Love - Digital Love Letter
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A romantic digital love letter portfolio with a cozy cafÃ© aesthetic.
 
-  <h1>Built with AI Studio</h2>
+## Deployment to Vercel
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+This project is optimized for deployment on [Vercel](https://vercel.com/).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### Steps to Deploy:
 
-</div>
+1.  **Connect to GitHub/GitLab/Bitbucket:**
+    Push your code to a repository on one of these platforms.
+2.  **Import to Vercel:**
+    - Go to [Vercel Dashboard](https://vercel.com/dashboard).
+    - Click **"Add New"** -> **"Project"**.
+    - Select your repository.
+3.  **Configure Project:**
+    - Vercel should automatically detect **Vite** as the framework.
+    - **Build Command:** `npm run build`
+    - **Output Directory:** `dist`
+4.  **Environment Variables:**
+    - If you are using any API keys (like `GEMINI_API_KEY`), add them in the **"Environment Variables"** section of the Vercel project settings.
+5.  **Deploy:**
+    - Click **"Deploy"**.
+
+### SPA Routing
+
+A `vercel.json` file has been added to ensure that client-side routing (React Router) works correctly when users refresh the page or visit sub-routes directly.
